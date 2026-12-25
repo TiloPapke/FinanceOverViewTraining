@@ -16,11 +16,10 @@ askama = "0.15.0"
 async-session = "3.0.0"
 async-trait = "0.1.89" # see https://stackoverflow.com/questions/65921581/how-can-i-define-an-async-method-in-a-trait and https://crates.io/crates/async-trait
 
-axum = { version = "0.8.8"}
-axum-extra = { version = "0.12.3", features = ["typed-header", "cookie"] }
+axum = { version = "0.8.9"}
 axum-server = {version = "0.8", features = ["tls-rustls"] }
-axum_session = { version = "0.17.0" }
-axum_session_mongo = { version = "0.5.1" }
+axum_session = { version = "0.23.2" }
+axum_session_mongo = { version = "0.11.0" }
 
 futures = "0.3"
 

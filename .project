@@ -3,6 +3,7 @@
 	<name>FinanceOverViewTraining</name>
 	<comment></comment>
 	<projects>
+		<project>.cargo</project>
 	</projects>
 	<buildSpec>
 	</buildSpec>
